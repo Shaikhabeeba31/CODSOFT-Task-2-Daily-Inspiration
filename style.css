@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #333;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+header {
+    color: white;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+.quote-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.quote-icon {
+    font-size: 55px;
+    color: #764ba2;
+}
+
+#quote {
+    font-size: 23px;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+#author {
+    color: #764ba2;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    background: #764ba2;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #543078;
+    transform: scale(1.05);
+}
+
+.favorites {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.favorites h2 {
+    margin-bottom: 15px;
+    color: #764ba2;
+}
+
+.favorite-item {
+    background: #f2edfa;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+.favorite-item button {
+    margin-top: 8px;
+}
+
+footer {
+    color: white;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    #quote {
+        font-size: 19px;
+    }
+
+    .quote-card {
+        padding: 25px 15px;
+    }
+}
